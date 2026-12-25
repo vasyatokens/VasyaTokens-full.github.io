@@ -1,0 +1,250 @@
+:root {
+ --h:260;
+ --bg:hsl(var(--h) 31% 7%);--panel:hsl(var(--h) 28% 13%);
+ --surface:hsl(var(--h) 31% 17%);--line:hsl(var(--h) 25% 25%);
+ --muted:hsl(var(--h) 20% 74%);--accent:hsl(var(--h) 95% 80%);
+ --bright:hsl(var(--h) 85% 63%);--tint:hsl(var(--h) 42% 25%);
+ --shade:hsl(var(--h) 40% 11%);--rim:hsl(var(--h) 43% 37%);
+ --fill:linear-gradient(112deg,hsl(var(--h) 84% var(--depth,58%)),hsl(calc(var(--h) - 9) 84% calc(var(--depth,58%) - 15%)));
+ --glow:radial-gradient(ellipse at 32% 5%,hsl(var(--h) 64% 22%/.5),transparent 58%);
+}
+body,.mockup{background:var(--glow),var(--bg);background-attachment:fixed}
+:root[data-backdrop=stars]{--glow:radial-gradient(circle,#fff6 .8px,transparent 1.3px) 11px 20px/100px 87px,radial-gradient(circle,var(--accent) .7px,transparent 1px) 55px 11px/143px 115px,radial-gradient(ellipse at 27% 0%,var(--tint),transparent 60%)}
+:root[data-backdrop=plain]{--glow:none}
+header{background:hsl(var(--h) 30% 9%/.94);border-color:var(--line)}
+.balance,.giftPanel,.account .avatar,.rocketCard{background:linear-gradient(130deg,var(--rim),var(--surface));border-color:var(--rim)}
+#wallet,.filters button,.search,.sort,.gameCard,.rankRow,.myActions button,.methods button,.methods a,.design{background:var(--panel);border-color:var(--line)}
+.design{border:1px solid var(--line);border-radius:11px;width:42px;height:42px;flex-shrink:0;color:var(--accent)}
+.design:hover,.gameCard:hover,.earn button:hover,article:hover{border-color:var(--accent)}
+nav .active,.marked svg,.cardTop small,dialog label span,.profileLinks,.ledgerFooter,.rankRow button,.rankRow .place{color:var(--accent)}
+.marked svg{fill:currentColor}
+nav .active:after{background:var(--bright);box-shadow:0 -2px 14px var(--rim)}
+.primary,.filters .selected,.feature .o0,.mockup b{color:#fff;background:var(--fill);border-color:var(--bright);box-shadow:inset 0 1px 0 #ffffff38;text-shadow:0 1px 4px #0006}
+article{background:linear-gradient(115deg,hsl(var(--h) 30% 15%),var(--panel));border-color:var(--line)}
+dialog{border-color:var(--rim);scrollbar-width:thin;scrollbar-color:var(--rim) transparent}
+dialog input,dialog select,textarea,.opts button,.opts a,.quick button,.switchBar,select option{background-color:var(--shade);border-color:var(--line)}
+.switchBar .on,.opts .picked,.quick button:hover,.rankRow.self,.choices .status{color:#fff;background:var(--tint);border-color:var(--rim)}
+:focus-visible{outline-color:var(--accent)}
+.earn button[data-act=games],.earn button[data-act=promo]{background:var(--surface);border-color:var(--line);color:var(--text)}
+.earn button[data-act=games] svg{color:var(--accent)}
+.earn button[data-act=upgrader],.upgradeCard .gameArt{background:linear-gradient(115deg,#124953,#0b333b);border-color:#217375;color:#baffed}
+.earn button[data-act=upgrader] svg{color:#63ffdb}
+dialog .earn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.earn button{padding-inline:12px}
+.heading{flex-wrap:wrap}
+.heading .tools{margin-left:auto}
+.heading .search{width:205px}
+.bar{flex-wrap:wrap;height:auto;min-height:80px}
+.bar nav{min-height:76px}
+.account{max-width:100%}
+#wallet b{white-space:normal;overflow-wrap:anywhere;line-height:1.15}
+#myBalance,.operation b,.rankRow b{overflow-wrap:anywhere;white-space:normal}
+.operation b,.rankRow b{max-width:49%;text-align:right}
+.rankRow>div{min-width:105px}
+.rankRow{flex-wrap:wrap}
+.manageRow>div{flex:1 1 43%}
+.manageRow button{background:var(--tint);padding:7px 10px;border-radius:10px}
+.inlineSearch,.splitFields{display:flex;gap:10px;align-items:center}
+.inlineSearch input{margin:0}
+.splitFields label{flex:1;min-width:0}
+.splitFields select,.splitFields input{font-size:.92rem;text-overflow:ellipsis}
+.mockup,.mockup div{display:flex;align-items:center;gap:10px}
+.mockup{padding:18px;border:1px solid var(--line);border-radius:16px;justify-content:space-between}
+.mockup div{color:var(--accent)}
+.mockup b{padding:7px 13px;border-radius:9px;font-size:.88rem}
+.swatches{display:flex;gap:10px;margin:12px 0}
+.swatches button{height:36px;border-radius:12px;flex:1;background:hsl(var(--swatch) 74% 58%);box-shadow:inset 0 2px 0 #fff4}
+.swatches button[aria-pressed=true]{outline:2px solid white;outline-offset:2px}
+.swatches button[aria-pressed=false] svg{visibility:hidden}
+#hue{padding:0;accent-color:var(--accent);height:18px;cursor:pointer}
+[data-layout=compact] article{padding:13px;border-radius:14px}
+[data-layout=compact] .cardTop img{width:38px;height:38px;border-radius:9px}
+[data-layout=compact] .cardTop{margin-bottom:11px;gap:8px}
+[data-layout=compact] .foot{margin-top:9px}
+[data-layout=compact] .grid,[data-layout=list] .grid{gap:10px}
+[data-layout=compact] .choices:not(.feature .choices) button{padding:0 9px;height:39px;font-size:.9rem}
+[data-layout=list] .grid{grid-template-columns:1fr}
+@media(min-width:1200px){[data-layout=compact] .grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:820px){
+ [data-layout=list] article{display:grid;grid-template-columns:minmax(0,1fr) 40%;align-items:center;gap:6px 26px;padding:14px 20px}
+ [data-layout=list] .cardTop,[data-layout=list] .foot{margin:0}
+ [data-layout=list] .cardTop img{width:50px;height:50px}
+ [data-layout=list] .choices{grid-area:1/2/3/3}
+ [data-layout=list] .foot{justify-content:start;gap:16px}
+}
+#hero.forgeBanner{background:radial-gradient(ellipse at 70% 75%,#28c9c24a,transparent 55%),linear-gradient(115deg,var(--shade),var(--tint))}
+#hero.forgeBanner:before{background:repeating-radial-gradient(ellipse at 74% 55%,transparent 0 58px,#fff1 59px 60px,transparent 61px 76px)}
+.forgeBanner .primary{margin-top:24px}
+.forgeBanner p{max-width:50%;color:#e8e4fa}
+.showSkin{position:absolute;inset:0 0 0 47%;pointer-events:none;z-index:-1}
+.showSkin .skin{width:60%;height:100%;position:absolute;filter:drop-shadow(0 6px 24px #5fe4fb4a)}
+.showSkin .skin:first-child{left:0;rotate:-25deg;scale:.77}
+.showSkin .skin:nth-child(2){left:16%;rotate:-10deg;z-index:1}
+.showSkin .skin:last-child{right:-2%;rotate:25deg;scale:.65}
+@media(max-width:1300px){
+ .heading .tools{width:100%}.heading .search{flex:1;width:auto}
+ .heading .earn{margin-left:auto;margin-right:0}
+}
+@media(max-width:1040px){
+ .bar nav{min-height:50px}
+}
+@media(max-width:750px){
+ .heading .earn{grid-row:1;grid-column:1/-1;width:100%}
+ .heading .earn button{flex:1;padding-inline:5px}
+ .forgeBanner .feature h2{margin-top:25px}
+ .showSkin{left:52%}.showSkin .skin:nth-child(2){width:100%;left:0}
+ .showSkin .skin:not(:nth-child(2)){display:none}
+}
+@media(max-width:530px){
+ .heading .earn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ .heading .earn button{font-size:.87rem;gap:6px}
+ .earn button svg{display:block}
+ .heading .search svg{display:none}
+ .bar{row-gap:8px}.account{min-width:0;flex:1;justify-content:flex-end}
+ .account button{flex-shrink:0}.account #wallet{min-width:0;flex-shrink:1}
+ #wallet b{font-size:.8rem}#wallet:has(b.long) img{display:none}
+ .design{width:37px}.heading .tools{gap:6px}.heading .sort select{padding-left:9px}
+ .heading .sort svg:first-child{display:none}
+ .manageRow button{flex-direction:row;gap:7px}
+ .manageRow>div{flex-basis:50%}
+}
+dialog:has(#forge){width:min(870px,96%);padding:24px}
+dialog:has(#forge) .modalTitle{margin-bottom:10px}
+.forgeTop,.forgeTop b,.shelfTop,.shelfTop div,.slot b,.skinCard b,.forgeActions,.multiples{display:flex;align-items:center;gap:7px;justify-content:center}
+.forgeTop,.shelfTop{justify-content:space-between;font-size:.92rem}
+.forgeTop{margin-bottom:15px}
+.forgeTop button{color:var(--accent)}
+.machinePanel{
+ display:grid;grid-template-columns:1fr 30% 1fr;align-items:center;
+ padding:14px;gap:6px;border-radius:20px;isolation:isolate;position:relative;
+ border:1px solid var(--rim);overflow:hidden;
+ background:radial-gradient(ellipse at 50% 30%,var(--tint),var(--shade) 72%);
+}
+.machinePanel:before{content:'';position:absolute;inset:0;z-index:-1;background:repeating-radial-gradient(circle at center,transparent 0 70px,#ffffff12 71px,transparent 72px 86px)}
+.slot,.skinCard{flex-direction:column;min-width:0;gap:4px;
+ background:radial-gradient(ellipse at 50% 40%,color-mix(in srgb,var(--metal) 18%,transparent),transparent 72%)}
+.slot{padding:5px;border-radius:16px;border:1px solid transparent}
+.slot:hover{border-color:var(--line)}
+.slot small{color:var(--metal);font-weight:750}
+.skinName{overflow-wrap:anywhere;line-height:1.28}
+.skin{display:block;width:100%;height:104px;stroke:none;filter:drop-shadow(0 6px 6px #030517a1);transition:transform .28s}
+button:hover>.skin{transform:translateY(-3px) rotate(4deg) scale(1.05)}
+.slot b,.skinCard b{font-size:.9rem;gap:4px}
+.slot .coin,.skinCard .coin,.forgeActions .coin{width:17px}
+.meter{position:relative;display:flex;align-items:center;flex-direction:column;justify-content:center;aspect-ratio:1;width:min(81%,163px);
+ margin:auto;border-radius:50%;background:conic-gradient(#63ffcd var(--chance),#ffffff24 0);isolation:isolate;
+ box-shadow:0 0 0 7px #ffffff08,0 0 60px #69e9ff18}
+.meter:before,.meter:after{content:'';position:absolute;inset:8px;z-index:-1;background:var(--shade);border-radius:50%}
+.meter:after{inset:13px;background:repeating-conic-gradient(#ffffff45 0 1deg,transparent 1deg 6deg);mask:radial-gradient(circle,#0000 65%,#000 66%)}
+.hand{position:absolute;inset:-9px;z-index:1}
+.hand:after{content:'';display:block;margin:auto;width:17px;height:17px;background:white;clip-path:polygon(0 0,100% 0,50% 100%)}
+.meter strong{font-size:clamp(1.1rem,3vw,1.8rem);letter-spacing:-.7px;font-weight:800}
+.multiples{margin:12px auto}
+.multiples button,.shelfTop button{background:var(--surface);border:1px solid var(--line);border-radius:9px;padding:5px 13px;font-size:.88rem;color:var(--muted)}
+.multiples button.on{border-color:var(--accent);color:white;background:var(--tint)}
+#forge button:disabled{opacity:.42}
+#forge .slot:disabled{opacity:1}
+.forgeActions{flex-wrap:wrap}
+.forgeActions button{padding:0 22px;height:44px;font-size:.97rem}
+.forgeActions .secondary{background:var(--surface);border:1px solid var(--rim);border-radius:12px}
+.notice{text-align:center;color:#ddd9ee;margin:10px 0 17px;font-size:.89rem}
+.forgeSearch{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:8px;margin-top:10px}
+.forgeSearch input,.forgeSearch select{font-size:.9rem;padding-block:9px;margin-top:0}
+.shelfTop{margin:10px 0}
+.shelfTop button{padding:5px 8px}
+.itemGrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.skinCard{padding:7px 4px 11px;background-color:var(--shade);border:1px solid var(--line);border-bottom:2px solid color-mix(in srgb,var(--metal) 63%,var(--shade));border-radius:12px}
+.skinCard[aria-pressed=true],.skinCard:hover{border-color:var(--metal);box-shadow:inset 0 0 17px color-mix(in srgb,var(--metal) 18%,transparent)}
+.skinCard .skin{height:73px}
+.skinCard .skinName{font-size:.84rem;min-height:2.6em;display:flex;align-items:center;justify-content:center;text-wrap:balance}
+.skinCard b{font-size:.84rem}
+#dialog[aria-busy] #forge{pointer-events:none}
+#dialog[aria-busy] .forgeActions{opacity:.6}
+@media(max-width:770px){
+ .itemGrid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ dialog:has(#forge){padding:15px}
+ .slot{font-size:.9rem}
+ .forgeSearch{grid-template-columns:1fr 1fr}
+ .forgeSearch input{grid-column:1/-1}
+}
+@media(max-width:550px){
+ .itemGrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+ .machinePanel{padding:10px 3px;grid-template-columns:minmax(0,1fr) 28% minmax(0,1fr);gap:2px}
+ .skin{height:77px}.slot{padding:2px;font-size:.85rem}
+ .meter{width:90%}.meter strong{font-size:clamp(.79rem,3.8vw,1.2rem)}
+ .meter:before{inset:5px}.meter:after{display:none}.meter small{font-size:.77rem}
+ .hand{inset:-6px}.hand:after{width:12px;height:12px}
+ .slot b,.skinCard b,.skinCard .skinName{font-size:.78rem}
+ .slot .coin,.skinCard .coin{width:14px}
+ .forgeActions button{padding:0 10px;font-size:.87rem;flex-grow:1}
+ .multiples button{flex:1;padding:5px 2px}
+ .forgeSearch select{font-size:.82rem;padding-left:7px;padding-right:25px;background-position:right 6px center}
+ .skinCard .skin{height:61px}
+ .skinCard .skinName{min-height:2.65em}
+ #forge .switchBar button{font-size:.82rem}
+ .slot .skinName{min-height:2.65em}
+}
+@media(max-width:390px){
+ .itemGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .slot .coin{display:none}.meter small{display:none}
+ .forgeTop{font-size:.81rem}
+ .forgeSearch select{font-size:.78rem}
+ dialog:has(#forge){padding:12px}
+}
+#hero:not(.forgeBanner):before{background:linear-gradient(90deg,hsl(var(--h) 66% 11%/.96),hsl(var(--h) 72% 15%/.66) 32%,transparent 72%)}
+.featureLabel,.feature .o1{color:#fff;background:hsl(var(--h) 54% 26%/.72);border-color:hsl(var(--h) 55% 78%/.54)}
+.featureLabel svg{stroke:var(--accent);fill:var(--accent)}
+#toast,.recent span{background-color:var(--tint);border-color:var(--rim)}
+@media(max-width:650px){
+ #hero:not(.forgeBanner):before{background:linear-gradient(0deg,hsl(var(--h) 55% 14%) 10%,hsl(var(--h) 52% 12%/.65) 58%,transparent 95%),linear-gradient(90deg,hsl(var(--h) 55% 13%/.7),transparent)}
+ .bar:has(#wallet b.long) .logo img{display:none}
+ .bar:has(#wallet b.long) #wallet{height:auto;min-height:36px;padding:4px 6px}
+}
+@media(min-width:1041px) and (max-width:1220px){.account #create span{display:none}}
+.ownerCredit{width:100%;margin-bottom:14px}
+.setTabs{display:flex;align-items:center;gap:8px;margin-top:12px}
+.setTabs button{flex:1;background:var(--surface);padding:8px 0;border:1px solid var(--line);border-radius:11px;font-size:.88rem;color:var(--muted)}
+.setTabs [aria-pressed=true]{color:white;border-color:var(--accent);background:var(--tint)}
+.itemSet{font-size:.77rem;letter-spacing:.025em;color:var(--metal)}
+@media(max-width:500px){.setTabs{gap:4px}.setTabs button{font-size:.79rem}}
+.ownerCredit,.manageActions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;width:100%}
+.ownerCredit button{min-height:44px;font-size:.9rem;flex:1;padding:8px;min-width:132px;border-radius:12px}
+.manageRow .manageActions button{flex:auto;min-height:39px;flex-direction:row}
+.ownerCredit .debit,.manageRow .debit{background:#412336;color:#ffafc5;border:1px solid #783951}
+#grant .debit{background:#ad3051;color:white}
+#grant .allCoins{color:var(--accent);min-height:36px}
+#grant .row{flex-wrap:wrap}
+#afterDebit{font-size:.875rem;color:var(--muted)}
+.giftPanel>div{min-width:0;overflow-wrap:anywhere}
+a.getAndroid{display:flex;min-height:42px;width:100%;margin-top:10px;font-size:.92rem;color:var(--accent);background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.myActions a.getAndroid{margin:0;order:5}
+footer.wrap{flex-wrap:wrap;gap:14px}
+footer.wrap a{color:var(--accent)}
+.roleTags{display:flex;gap:4px;flex-wrap:wrap;margin:6px 0 3px}
+.roleTag{background:#d2c4ff15;color:#e3ddf8;border-radius:7px;line-height:1.35;font-size:.79rem;display:inline-flex;align-items:center;font-weight:700;padding:3px 7px;max-width:100%;overflow-wrap:anywhere}
+.roleTag.owner,.roleTag.secondOwner{background:#523825;color:#ffdf91}
+.roleTag.deputyOwner{background:#582f49;color:#ffc5df}
+.roleTag.admin,.roleTag.deputyAdmin{background:#203862;color:#bcddff}
+.roleTag.betaTester,.roleTag.tester{background:#153e41;color:#8efbdd}
+.manageRow .manageActions button[data-act=roleEditor]{color:var(--text);background:var(--rim)}
+.manageRow .roleSaved{min-width:100%;font-size:.875rem;color:#79ebc8}
+dialog:has(#roles){width:min(540px,95vw)}
+.rolePreview{background:linear-gradient(130deg,var(--tint),var(--surface));border-radius:15px;padding:14px 16px;overflow-wrap:anywhere}
+.rolePreview strong{font-size:1.08rem}
+.rolePreview small,.roleChoice small{margin:2px 0;text-align:left;font-weight:500;line-height:1.4}
+.roleList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#roles .roleChoice{display:flex;align-items:start;gap:10px;padding:12px;border-radius:13px;border:1px solid var(--line);margin:0;background:var(--shade);cursor:pointer;line-height:1.35}
+#roles .roleChoice:has(input:checked){background:var(--tint);border-color:var(--accent)}
+#roles .roleChoice input{width:18px;height:18px;margin:2px 0 0;flex-shrink:0;accent-color:var(--accent);cursor:pointer}
+#roles .roleChoice div{min-width:0;overflow-wrap:anywhere}
+#roles .badgeChoice{margin-top:10px;align-items:center}
+#roles .verified{float:none}
+#roles .row{margin-top:19px}
+#roles .roleHelp{font-size:.875rem;margin:7px 0 12px;color:var(--muted)}
+.clearRoles{color:var(--accent);padding:4px;font-size:.875rem}
+.clearRoles:disabled{opacity:.55}
+@media(max-width:500px){
+ .roleList{grid-template-columns:1fr}
+ #roles .roleChoice{align-items:center;padding:11px 12px}
+ .manageRow .manageActions button[data-act=roleEditor]{flex-basis:100%}
+}

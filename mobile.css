@@ -1,0 +1,66 @@
+.mobileBeta{padding:0 0 calc(96px + env(safe-area-inset-bottom));min-height:100dvh}
+.mobileBeta header{background:none;border:none}
+.mobileBeta .bar,.mobileBeta main,.mobileHub{max-width:560px;width:92%;margin:auto}
+.mobileBeta .bar{min-height:72px;height:auto;padding-top:max(12px,env(safe-area-inset-top));padding-bottom:10px;gap:6px;justify-content:space-between}
+.mobileBeta .bar .account{flex:0 1 auto;min-width:0}
+.mobileBeta .logo{font-size:clamp(1rem,4.35vw,1.3rem)}
+.mobileBeta .logo img{height:33px;width:33px;margin-right:6px}
+.mobileBeta #wallet{max-width:170px;height:auto;min-height:38px;padding:4px 10px}
+.mobileBeta #wallet b{overflow-wrap:anywhere;white-space:normal}
+.mobileBeta footer,.mobileBeta .avatar,.mobileBeta #create,.mobileBeta.atHub main,.mobileBeta.atHub nav,.mobileBeta:not(.atHub) .mobileHub{display:none}
+.mobileBeta nav{width:100%;order:4;justify-content:space-between;gap:3px;min-height:52px;height:auto;padding-block:6px}
+.mobileBeta nav button{flex-direction:column;font-size:.81rem;gap:4px}
+.mobileBeta nav button[data-act=rank]{display:none}
+.mobileBeta nav button.active:after{bottom:-7px}
+.mobileBeta main .grid{grid-template-columns:1fr}
+.mobileBeta main .heading{display:flex;flex-direction:column;align-items:stretch}
+.mobileBeta main .heading .earn{display:grid;grid-template-columns:1fr 1fr;width:100%}
+.mobileBeta #hero .feature{width:100%;padding:24px 18px}
+.mobileBeta #hero .feature h2{margin-top:42px}
+.mobileBeta #hero .carousel{top:20px;bottom:auto}
+.mobileBeta #hero .choices{max-width:100%}
+.mobileBeta #hero.forgeBanner .showSkin{left:55%}
+.mobileBeta #hero.forgeBanner .showSkin .skin:nth-child(2){left:0;width:100%}
+.mobileBeta .filters{max-width:100%}
+.mobileBeta .heading .tools{width:100%;margin:0}
+.mobileBeta .heading .search{flex:1;min-width:0}
+#mobileTabs,.hubLine,.hubLine button,.startGame,.hubLink,.hubTools,.hubSets,.duoGames{display:flex;align-items:center}
+#mobileTabs{background:color-mix(in srgb,var(--panel) 95%,transparent);backdrop-filter:blur(20px);position:fixed;bottom:0;left:50%;transform:translateX(-50%);z-index:4;width:min(100%,600px);padding:10px 6px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line);border-radius:22px 22px 0 0;box-shadow:0 -10px 35px #09071830}
+#mobileTabs button{flex:1;flex-direction:column;gap:4px;color:var(--muted);font-size:.8rem;min-height:50px}
+#mobileTabs button.chosen{color:var(--accent)}
+#mobileTabs svg{width:23px;height:23px}
+.mobileBeta #toast{bottom:94px}
+.hubLine{justify-content:space-between;margin:23px 0 12px}
+.hubLine:first-child{margin:0 0 14px}
+.hubLine h2{font-size:1.26rem;letter-spacing:-.7px}
+.hubLine button{font-size:.875rem;gap:6px;color:var(--accent);min-height:32px}
+.testTag{letter-spacing:1.5px;font-weight:800;font-size:.77rem;line-height:1;border:1px solid var(--rim);background:var(--surface);padding:6px 10px;border-radius:8px;color:var(--accent)}
+.featureGame,.duoGames button{border-radius:22px;position:relative;overflow:hidden;text-align:left;isolation:isolate;border:1px solid #ffffff25}
+.featureGame{display:flex;width:100%;justify-content:start;padding:22px 6%;background:radial-gradient(circle at 75% 48%,#41e8b465,transparent 35%),linear-gradient(110deg,#113239,#136263 80%,#158278);min-height:clamp(161px,42vw,204px)}
+.featureGame:before,.duoGames button:before{content:'';position:absolute;inset:0;z-index:-1;background:repeating-radial-gradient(circle at 78% 48%,transparent 0 20px,#fff2 21px,transparent 22px 34px),radial-gradient(circle,#fff6 .9px,transparent 1.4px) 2px 6px/57px 49px}
+.featuredCopy{display:flex;align-items:start;gap:5px;flex-direction:column}
+.featuredCopy small{color:#8efbdd;font-size:.9rem;font-weight:700}
+.featuredCopy strong{font-size:clamp(1.47rem,6.6vw,2.1rem);letter-spacing:-1px;line-height:1.25;text-shadow:0 1px 5px #052d38}
+.startGame{background:#a2ffe3;color:#0b3736;border-radius:12px;padding:10px 17px;font-size:.94rem;gap:6px;font-weight:800;margin-top:12px}
+.gemRays{position:absolute;right:-2%;width:48%;z-index:-1;transform:rotate(11deg)}
+.gemRays .skin{width:100%;height:auto;filter:drop-shadow(0 10px 10px #0f141757) drop-shadow(0 0 15px #8af8fc40)}
+.duoGames,.hubSets,.hubTools{gap:10px;margin-top:11px}
+.duoGames button{flex:1;min-width:0;display:flex;flex-direction:column;align-items:start;justify-content:end;gap:2px;height:145px;background:linear-gradient(150deg,#412494,#1c1245);padding:14px}
+.duoGames button:last-child{background:linear-gradient(140deg,#9b3568,#381731)}
+.duoGames button:before{background:radial-gradient(circle,#fff9 .9px,transparent 1.4px) 4px 7px/56px 49px,radial-gradient(circle,#fff4 .9px,transparent 1.4px) 3px 4px/39px 39px}
+.duoGames strong{font-size:1.16rem;font-weight:800;letter-spacing:-.5px}
+.duoGames small{font-size:.785rem;text-align:left;color:#ede4fb;font-weight:600;line-height:1.2}
+.orbRocket,.orbPad{position:absolute;top:7px;right:13%;width:61px;transform:rotate(38deg);filter:drop-shadow(0 3px 12px #dfb4fc77);z-index:-1}
+.orbPad{transform:rotate(21deg);width:84px;right:11%;top:2px;color:#ffbedc}
+.orbPad svg{width:84px;height:84px;stroke-width:1.4;fill:#641943}
+.hubSets button,.hubTools button,.hubLink{border-radius:16px;border:1px solid var(--line);background:var(--panel)}
+.hubSets button{flex:1;flex-direction:column;gap:1px;padding:7px 4px 12px;min-width:0;background:radial-gradient(ellipse at 60% 35%,var(--tint),var(--panel) 69%)}
+.hubSets strong{font-size:.91rem}
+.hubSets .skin{height:clamp(65px,18vw,91px);margin-bottom:5px}
+.hubTools button{height:46px;font-size:.88rem;flex:1;background:var(--surface)}
+.hubTools svg{color:var(--accent)}
+.hubLink{padding:13px;width:100%;gap:13px;text-align:left;justify-content:start;font-size:.95rem;overflow-wrap:anywhere}
+.hubLink img{width:56px;border-radius:11px}
+.hubLink small{display:block;margin-top:4px}
+.hubNote{font-size:.81rem;color:var(--muted);text-align:center;margin:15px 0}
+@media(max-width:370px){.duoGames button{padding:10px}.duoGames small{font-size:.75rem}.mobileBeta .logo img{width:26px;height:26px}.mobileBeta #wallet img{display:none}.mobileBeta #wallet{padding:4px 6px}.duoGames strong{font-size:1.06rem}}
