@@ -11,4 +11,4 @@ createServer(async(req,res)=>{
  const response=await worker.fetch(request,env)
  res.writeHead(response.status,Object.fromEntries(response.headers))
  res.end(Buffer.from(await response.arrayBuffer()))
-}).listen(Number(arg('--port',4173)),arg('--host','127.0.0.1'))
+}).listen(Number(arg('--port',4173)),arg('--host','0.0.0.0'))
